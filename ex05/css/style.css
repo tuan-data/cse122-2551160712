@@ -1,0 +1,46 @@
+body{
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 16px;
+}
+
+h1{
+    color: #c2185b;
+    font-size: 26px;
+    text-align: center;
+    margin: 0 0 22px;
+}
+
+.luoi{
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: 24px;
+}
+.cot-trai img{
+    max-width: 100%;
+    display: block;
+}
+h2{
+    display: inline-block;
+    background: #ffc0cb;
+    color: #000;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 4px 10px;
+    margin: 0;
+}
+ul {
+    line-height: 1.9;
+    margin: 8px 0 16px;
+}
+.gioi-thieu ul{
+    list-style-type: square;
+}
+.lien-he ul{
+    list-style-type: circle;
+}
+footer p{
+    color: #0000ee;
+    text-decoration: underline;
+    text-align: center;
+}
