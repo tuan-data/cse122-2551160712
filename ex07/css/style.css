@@ -1,0 +1,81 @@
+:root{
+    --do: #c8102e;
+    --hong: #fbe3e8;
+}
+*{ box-sizing: border-box;}
+body{
+    margin: 0;
+    padding: 24px 0;
+    background:#eeeeee;
+    font-family: Arial, sans-serif;
+    line-height:1.6;
+    color: #222222;
+}   
+.trang{
+    width: 860px;
+    margin: 0 auto;
+    background: #ffffff;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+}
+.tieu-de-chinh{
+    background: var(--do);
+    color: #ffffff;
+    padding: 14px;
+    text-align: center;
+}
+.tieu-de-phu{
+    background: var(--hong);
+    color: var(--do);
+    font-weight: 700;
+    padding: 7px;
+    text-align: center;
+}
+.tieu-de-chinh h1{ 
+    margin:0;
+    font-size:26px;
+}
+.tieu-de-phu h2{
+    margin:0;
+    font: size 18px;
+}
+
+.than-trang{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+.khuyen-mai{
+    grid-column: 2;
+    grid-row: 1;
+    padding: 20px 24px;
+    border-left:1px solid #dddddd;
+}
+
+.giai-thuong{
+    grid-column: 1;
+    grid-row: 2;
+    padding: 20px 24px;
+}
+.anh-khuyen-mai{
+    float: right;
+    width: 180px;
+    height: auto;
+    margin: 0 0 10px 14px;
+}
+.khuyen-mai div + div{
+    margin-top: 16px;
+}
+h3{
+    color: var(--do);
+    margin: 0 0 6px;
+    font-size: 17px;
+}
+.cot-trai div + div{
+    margin-top: 16px;
+}
+ul,ol{
+    margin: 0;
+    padding-left: 22px;
+}
+li{
+    margin-bottom: 8px;
+}

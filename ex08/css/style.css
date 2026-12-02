@@ -1,0 +1,76 @@
+.post{
+    display: grid;
+    grid-template-columns: 1fr 140px;
+    gap: 15px;
+}
+.layout{ /* chia cột cho 2 phần nav và main */
+    display:grid;
+    grid-template-columns: 210px 1fr;
+}
+*{
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    background: #eef2f6;
+}
+
+header{
+    background: #ffffff;
+    padding: 20px;
+    border-bottom: 3px solid #1668C1;
+}
+header h1{
+    color: #1668C1;
+    margin: 0;
+}
+
+
+/* menu bên trái*/
+.sidebar{
+    background: #f5f9fd;
+    border-right: 1px solid #dde5ee;
+    padding: 15px;
+}
+.sidebar h2{
+    font-size: 11px;
+    color: #777;
+    text-transform: uppercase;
+}
+.sidebar ul{
+    list-style: none;
+    padding:0;
+}
+.sidebar a{
+    display: block;
+    padding: 5px 0;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+/* bài viết */ 
+.content{
+    padding: 20px;
+}
+.title-color{
+    margin: 10px 0 0;
+    padding: 7px 12px;
+    font-size: 16px;
+    font-weight: normal;
+}
+.post{
+    padding: 12px 0;
+    border-bottom: 1px dashed #ddd ;
+}
+.post h3{
+    color: #1668C1;
+    margin: 0 0 4px;
+    font-size: 14px;
+}
+.post p{
+    margin: 0;
+}
+.post img{
+    border-radius: 6px;
+}
